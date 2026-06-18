@@ -1,0 +1,138 @@
+#navlist{
+   list-style: none;
+}
+.container{
+    height:100vh ;
+    width: 100vw;
+    overflow-x:none ;
+    background: #e2e5e8;
+}
+.navcontainer{
+    width: 100vw;
+    background: #2A7B9B;
+    background-color:rgba(113,113,154,0.776);
+    min-height: 100px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     position: relative;
+
+}
+nav{
+    width: 100%;
+    padding-right: 2rem;
+}
+.navlist{
+    width: 100%;
+    margin-left: 15px;
+    margin-right: 15px;
+
+     list-style: none;
+     font-size: 2.5rem;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+
+}
+#navlogo{
+    font-size: 2.5rem;
+    color:blue;
+}
+a{
+    text-decoration: none;
+}
+#navitems{
+    display: flex;
+    gap: 20px;
+}
+.footer{
+      background: #2A7B9B;
+    background-color:rgba(113,113,154,0.776);
+    color: azure;
+    width:100%;
+    text-align: center;
+    min-height: 40px;
+
+}
+.footerbox p {
+    color: azure;
+    font-size: 2rem;
+}
+.contentbox{
+    width: 50%;
+    margin: auto;
+    border: 1px solid  black;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding:3rem ;
+    box-shadow: 0px 0px  30px black;
+}
+.item{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.rightbox{
+    position: relative;
+    overflow: hidden;
+    transition:  all 0.3s linear 0s;
+    box-shadow: 1px 1px 10px  black;
+    border-radius: 20px;
+}
+.rightbox img{
+
+    border-radius: 20px;
+    transition:all 0.6s linear 0s;
+}
+.rightbox:hover{
+    transform: scale(1.1);
+}
+.leftbox img{
+     height: 100px;
+     width: 300px;
+    border-radius: 20px;
+    transition:all 0.6s linear 0s;
+}
+.leftbox img:hover{
+    transform: scale(1.1);
+}
+
+.leftbox{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.leftbox h2{
+    font-style: 2rem;
+}
+.ingbox{
+    font-size: 1.3rem;
+}
+.recipebox{
+      font-size: 1.1rem;
+}
+.rightbox .overlay{
+    position:absolute;
+    top: 0;
+    left: 0;
+    height: 100;
+    width: 100%;
+    background-color: rgba(36,34,34,0.713);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    opacity:0 ;
+    transition: all 0.3s linear 0s ;
+}
+.rightbox:hover .overlay{
+    opacity: 1;
+}
+
+.rightbox .overlay span{
+    color: white;
+    font-size: 1.2rem;
+}

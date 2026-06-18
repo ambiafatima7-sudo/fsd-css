@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    height: 100%;
+    width: 100%;
+}
+.container{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(69,62,62);
+    display: grid;
+    gap: 0.4rem;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(4,200px  );
+    padding: 4rem;
+    border: 2px solid white;
+    /*justify-items: end;saare end maii place mai hojyenge*/
+    /*agr center krenge saare center mai place hojyege
+    ye horizontally kaam krta hai*/
+    /*agr hmm vertically items ko krenge
+    align-items: center;*/
+    place-items: center;/*vertically horizontally dono ko place krdiyaa*/
+    
+
+}
+.item{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(57, 221, 95);
+    border: 5px solid rgb(212, 183, 183);
+    /*ye horizontal axis ke liye haii
+    justify-self: end;/*cell ke end mai place hojyega*/
+    /*justify-self:stretch ye strecth krlega child ko height or widthdefine nhi hona chyie*/
+    /* ye verticall ke liye haii
+    align-self: end;cell ke andr bottom most point prr ayega
+  in dono property ki milakrr play self property bnti haii
+    place-self:center ;vertically or horizontally dono ka center lekkr aayegaa*/
+     /* agr hmm height or width ko mark krrkhe hai to strcth nhi hoga */
+     
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 2d transform</title>
+    <style>
+        .container{
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .box{
+            width: 400px;
+            height:400px;
+            background-color: beige;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;/*center mai placed hogya*/
+            transition: all 3s linear 1s;
+        }
+        p{
+            font-size:36px ;
+        }
+        .box:hover{
+            /*transform: rotate(360deg);
+            transform: scale(2);/*size ko do guna bda krna chata hu
+            /*size ko decrease ktdkste ho 
+            transform: scale(0.5);
+            transform: rotate(-45deg);/*anticloackwise ghumega*/
+            transform: skew(45deg);/*tilt krna ho*/
+            /*movement  x and y direction both movement kitna krna hai minus krne prr reverse directin mai move krega */
+            transform: translate(500px,500px);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="box">
+        <p>hiiiiiii</p></div>
+    </div>
+</body>
+</html>
